@@ -19,7 +19,7 @@ body::before{content:"";position:fixed;inset:-40%;background:radial-gradient(cir
 @keyframes drift{to{transform:translate(8%,-6%) rotate(12deg)}}
 .stars-bg{position:fixed;inset:0;background-image:radial-gradient(1.5px 1.5px at 20px 30px,#fff,transparent),radial-gradient(1px 1px at 90px 120px,#9ff,transparent),radial-gradient(1px 1px at 160px 60px,#fff,transparent),radial-gradient(1.5px 1.5px at 130px 180px,#e9c8ff,transparent);background-size:200px 220px;opacity:.45;animation:twinkle 4s ease-in-out infinite alternate}
 @keyframes twinkle{to{opacity:.2}}
-#app{position:fixed;inset:0;padding:env(safe-area-inset-top,0) env(safe-area-inset-right,0) env(safe-area-inset-bottom,0) env(safe-area-inset-left,0)}
+#app{position:fixed;inset:0 0 62px 0;padding:env(safe-area-inset-top,0) env(safe-area-inset-right,0) 0 env(safe-area-inset-left,0)}
 .screen{display:none;flex-direction:column;height:100%;max-width:760px;margin:0 auto;position:relative}
 .screen.active{display:flex;animation:enter .28s ease-out}
 @keyframes enter{from{opacity:0;transform:translateY(10px)}}
@@ -192,6 +192,16 @@ input[type=range]{width:100%;height:32px;accent-color:var(--cyan)}
 body.calm *,body.calm::before{animation:none!important;transition:none!important}
 body.calm .tile.hint i,body.calm .cell.hint,body.calm .pad.hint{box-shadow:0 0 14px 3px var(--gold)}
 @media (prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}}
+
+/* Adsterra placements */
+.adsterra-footer{position:fixed;z-index:15;left:0;right:0;bottom:0;min-height:62px;padding:6px 0 calc(6px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;justify-content:center;background:rgba(8,11,24,.96);border-top:1px solid rgba(140,160,255,.18)}
+.adsterra-banner-inner{width:320px;height:50px;max-width:100%;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.adsterra-native-wrap{width:100%;max-width:340px;margin:8px auto 4px;padding:8px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.035);min-height:90px}
+.adsterra-native-wrap #container-607994225602ff8731903f142cfc5d45{width:100%;min-height:60px}
+.ad-label{font-size:9px;letter-spacing:.12em;color:var(--dim);text-align:center;margin-bottom:5px}
+.smartlink-card{display:flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:8px 12px;margin:8px auto 0;width:100%;max-width:340px;border:1px solid rgba(255,209,102,.45);border-radius:12px;background:rgba(255,209,102,.07);color:var(--gold);font-weight:600;text-decoration:none}
+.smartlink-card:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media (max-height:560px) and (orientation:landscape){#app{bottom:62px}.adsterra-footer{min-height:62px}}
 </style>
 </head>
 <body>
@@ -207,6 +217,14 @@ body.calm .tile.hint i,body.calm .cell.hint,body.calm .pad.hint{box-shadow:0 0 1
     <button type="button" class="btn" data-act="nav" data-to="modes">Game Modes</button>
     <button type="button" class="btn" data-act="nav" data-to="levels">Levels</button>
     <div class="row"><button type="button" class="btn small" data-act="nav" data-to="achievements">Achievements</button><button type="button" class="btn small" data-act="nav" data-to="profile">Profile</button><button type="button" class="btn small" data-act="nav" data-to="settings">Settings</button></div>
+    <!-- Adsterra Native Banner -->
+    <section class="adsterra-native-wrap" aria-label="Advertisement">
+      <p class="ad-label">ADVERTISEMENT</p>
+      <div id="container-607994225602ff8731903f142cfc5d45"></div>
+    </section>
+    <a class="smartlink-card" href="https://araplhn.org/4/2031bb5ca894ab010f6a2f7feb5dd7b9" target="_blank" rel="nofollow sponsored noopener noreferrer">
+      Sponsored offer · Open link ↗
+    </a>
   </div>
 </section>
 <section class="screen" id="s-modes"><header class="bar"><button type="button" class="icon" data-act="nav" data-to="menu" aria-label="Back">‹</button><h2>Game modes</h2><span class="sp"></span></header><div class="scroll" id="modelist"></div></section>
@@ -220,6 +238,22 @@ body.calm .tile.hint i,body.calm .cell.hint,body.calm .pad.hint{box-shadow:0 0 1
   <nav id="boosters" aria-label="Boosters"></nav>
 </section>
 </main>
+<!-- Adsterra 320x50 Banner: persistent footer, outside game controls -->
+<div class="adsterra-footer" aria-label="Advertisement">
+  <div class="adsterra-banner-inner">
+    <script>
+      atOptions = {
+        'key' : 'bb1174faf43ddbb047741da5d4c35116',
+        'format' : 'iframe',
+        'height' : 50,
+        'width' : 320,
+        'params' : {}
+      };
+    </script>
+    <script data-cfasync="false" src="https://bauval.org/22/bb1174faf43ddbb047741da5d4c35116"></script>
+  </div>
+</div>
+
 <canvas id="fx" aria-hidden="true"></canvas>
 <div id="modal" hidden><div id="card" class="panel" role="dialog" aria-modal="true"></div></div>
 <div id="toast" role="status"></div>
@@ -1826,5 +1860,15 @@ body.calm .tile.hint i,body.calm .cell.hint,body.calm .pad.hint{box-shadow:0 0 1
   init();
 })(window.NM);
 </script>
+
+<!-- Adsterra Native Banner loader -->
+<script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/607994225602ff8731903f142cfc5d45"></script>
+
+<!-- Adsterra Social Bar -->
+<script data-cfasync="false" src="https://bauval.org/14/3f7e379c5959b88c2b659cd863e88a43"></script>
+
+<!-- Adsterra Popunder -->
+<script data-cfasync="false" src="https://abscloud.org/1/b9a01c3e9f345f1054ec52c71495cb3a"></script>
+
 </body>
 </html>
