@@ -1,0 +1,16 @@
+html.large{font-size:118%}
+@media (max-width:360px){
+  .scroll{padding-inline:var(--s3)}.top{padding-inline:var(--s3);gap:6px}.xp{display:none}.money{padding:0 var(--s2);gap:4px}
+  .shortcut{font-size:.8rem;padding:0 var(--s2)}.boost small{font-size:9px}#boosters{gap:4px;padding-inline:6px}
+}
+@media (max-height:640px){.home .logo{display:none}.hero{gap:var(--s2);padding:var(--s3)}.hero p{display:none}.btn.huge{min-height:48px}}
+@media (orientation:landscape) and (max-height:560px){
+  #app{flex-direction:row}
+  #tabs{order:-1;flex-direction:column;width:68px;margin:0;border-top:0;border-right:1px solid var(--line)}
+  #tabs button{min-height:0}
+  #s-game{display:none;max-width:none}
+  #s-game.active{display:grid;grid-template-columns:230px minmax(0,1fr) 130px;grid-template-rows:auto auto 1fr}
+  #s-game .bar{grid-column:1}.hud{grid-column:1;flex-direction:column}.goalrow{grid-column:1}
+  #stage{grid-column:2;grid-row:1/-1}
+  #boosters{grid-column:3;grid-row:1/-1;grid-template-columns:1fr 1fr;align-content:center}
+}
