@@ -1,0 +1,30 @@
+{
+  "name": "neon-mind",
+  "version": "3.0.0",
+  "description": "Neon Mind puzzle game",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:test": "node scripts/build.mjs --test",
+    "serve": "node scripts/serve.mjs",
+    "test": "node tests/run.js",
+    "test:gameplay": "node tests/gameplay/levels.js && node tests/gameplay/balance.js",
+    "test:browser": "node scripts/build.mjs --test && python3 -I tests/browser/browser_test.py",
+    "test:all": "npm test && npm run test:gameplay && npm run test:browser"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hawngdau/neonmind.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hawngdau/neonmind/issues"
+  },
+  "homepage": "https://github.com/hawngdau/neonmind#readme",
+  "devDependencies": {
+    "esbuild": "0.25.10"
+  },
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  }
+}
