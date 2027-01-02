@@ -1,0 +1,15 @@
+/* Design tokens. Colours, spacing, radius, shadow and motion come from here. */
+:root{
+  --bg:#0A0D18;--surface:#131829;--surface-2:#1B2136;--line:#262D47;--line-strong:#3A4368;
+  --text:#EEF1FB;--dim:#9AA4C4;--gold:#FFC857;--pink:#FF5C93;--ok:#3DDC97;--cyan:#00F5FF;--purple:#9D4EDD;--blue:#4361EE;
+  --hue:#00F5FF;--alt:#4361EE;--on-accent:#06131A;
+  --s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;
+  --r1:10px;--r2:14px;--r3:20px;
+  --shadow:0 8px 24px rgba(0,0,0,.35);--fast:.14s ease;--enter:.22s ease-out;
+  --head:'Orbitron','Segoe UI',system-ui,sans-serif;
+  color-scheme:dark;
+}
+body[data-theme="ember"]{--hue:#FF9A4D!important;--alt:#E0437F!important;--bg:#140C10;--surface:#21141B;--surface-2:#2C1B24;--line:#3B2531}
+body[data-theme="aurora"]{--hue:#3DF5A0!important;--alt:#7A5CE0!important;--bg:#07141A;--surface:#0E2129;--surface-2:#142D36;--line:#1E3D47}
+body[data-theme="void"]{--hue:#9BA6FF!important;--alt:#3A2A78!important;--bg:#020205;--surface:#0C0C14;--surface-2:#14141F;--line:#232334}
+body.contrast{--bg:#000;--surface:#0B0D14;--surface-2:#141824;--line:#8A93B8;--line-strong:#C7CEEB;--text:#fff;--dim:#D5DAF0}
