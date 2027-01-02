@@ -1,0 +1,3 @@
+node_modules/
+dist-test/
+tests/browser/shots/
